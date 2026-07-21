@@ -1,0 +1,6 @@
+{
+  "name": "The Legend",
+  "description": "Marketing website for a bold, iconic soft drink brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

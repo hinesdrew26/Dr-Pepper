@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #7D0C22;
+  --color-maroon-hover: #6a0a1d;
+  --color-maroon-dark: #4a0614;
+  --color-cream: #F5E6C8;
+  --color-cream-alt: #E8D5B5;
+  --color-gold: #C89B3C;
+  --color-gold-hover: #b58930;
+  --color-ink: #1A1210;
+
+  --font-display: "Fraunces", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-ink font-sans antialiased overflow-x-hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold;
+  }
+}
+
+.texture-bg {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+.bubble-bg {
+  background: radial-gradient(circle at 20% 30%, rgba(200, 155, 60, 0.15) 0%, transparent 20%),
+              radial-gradient(circle at 80% 70%, rgba(200, 155, 60, 0.1) 0%, transparent 25%),
+              linear-gradient(135deg, #7D0C22 0%, #570817 100%);
+}
+
+/* Hide scrollbar for flavor cards mobile scroll */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
